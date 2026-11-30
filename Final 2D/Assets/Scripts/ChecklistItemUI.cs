@@ -16,7 +16,7 @@ public class ChecklistItemUI : MonoBehaviour
 
         _itemImage.sprite = itemObject.GetComponent<SpriteRenderer>().sprite;
         // Store the required itemObject in _requiredItem.
-
+        _checkImage.enabled = false; 
         // Change our item sprite to the itemObject's SpriteRenderer's sprite.
 
     }
@@ -25,6 +25,7 @@ public class ChecklistItemUI : MonoBehaviour
     public void FoundItem ()
     {
         _checkImage.sprite = _filledCheckSprite;
+        _checkImage.enabled = true;
         // Change our checkbox sprite to the filled checkbox version.
     }
 

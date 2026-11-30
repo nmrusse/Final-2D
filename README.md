@@ -9,10 +9,11 @@ TODO.
 ## Playtesting Reports
 ### Milestone 1
 #### Report 1
-TODO.
+
+I liked how cute it was decorated but maybe separate the stuff a bit more just because I struggled in existing where I spawned also your missing some of the things needed such as the kick but I think you knew that already.
 
 #### Report 2
-TODO.
+Environment is well set up but the kick speed could be a little too powerful. Clock and checklist both worked for the 2 items
 
 ### Milestone 2
 #### Report 1
