@@ -80,7 +80,7 @@ public class GameController : MonoBehaviour
         int totalPoints = _commonPoints + _uncommonPoints + _rarePoints;
 
         // Tell the GameOverUI.
-        _gameOverUI.Activate(_commonPoints, _uncommonPoints, _rarePoints, totalPoints);
+    _gameOverUI.Activate(_commonPoints, _uncommonPoints, _rarePoints, totalPoints);
     }
 
     // ------------------------------------------------------------------------
@@ -103,11 +103,11 @@ public class GameController : MonoBehaviour
             break;
 
         case ItemRarity.Uncommon:
-            _uncommonPoints += 2;
+            _uncommonPoints += 1;
             break;
 
         case ItemRarity.Rare:
-            _rarePoints += 3;
+            _rarePoints += 1;
             break;
     }
 

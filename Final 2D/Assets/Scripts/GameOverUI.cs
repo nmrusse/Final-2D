@@ -21,9 +21,9 @@ public class GameOverUI : MonoBehaviour
         gameObject.SetActive(true);
 
         // Update the points text with the final scores.
-        _commonPointsText.text = commonPoints.ToString();
-        _uncommonPointsText.text = uncommonPoints.ToString();
-        _rarePointsText.text = rarePoints.ToString();
+        _commonPointsText.text = "Common: " + commonPoints.ToString();
+        _uncommonPointsText.text = "Uncommon: " + uncommonPoints.ToString();
+        _rarePointsText.text = "Rare: " + rarePoints.ToString();
         _finalPointsText.text = _itemString + finalPoints.ToString();
     }
 

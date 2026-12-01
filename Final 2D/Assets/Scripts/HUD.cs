@@ -52,12 +52,12 @@ public class HUD : MonoBehaviour
     }
 
     // ------------------------------------------------------------------------
-    public void UpdatePointsText (int commonPoints, int uncommonPoints, int rarePoints)
-    {
-        _commonPointsText.text = commonPoints.ToString();
-        _uncommonPointsText.text = uncommonPoints.ToString();
-        _rarePointsText.text = rarePoints.ToString();
-    }
+   public void UpdatePointsText(int commonPoints, int uncommonPoints, int rarePoints)
+{
+    _commonPointsText.text = "Common: " + commonPoints;
+    _uncommonPointsText.text = "Uncommon: " + uncommonPoints;
+    _rarePointsText.text = "Rare: " + rarePoints;
+}
     
 
     // ------------------------------------------------------------------------
