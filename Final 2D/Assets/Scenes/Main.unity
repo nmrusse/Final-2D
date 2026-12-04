@@ -7913,14 +7913,14 @@ RectTransform:
   m_GameObject: {fileID: 1984496982}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 2.9090831, y: 1.3273356, z: 1.4546143}
+  m_LocalScale: {x: 2.9090831, y: 1.7089446, z: 1.4546143}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 607836670}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -363.4843, y: 198.18814}
+  m_AnchoredPosition: {x: -363.4843, y: 209.61671}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1984496984
@@ -8920,7 +8920,7 @@ PrefabInstance:
       objectReference: {fileID: 6808066508303749529, guid: 7d1312dea1d7044b28d10a6a800401d5, type: 3}
     - target: {fileID: 710223211982882680, guid: 24f8d3b6fe2664d2d97f637042e42147, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.6462302
+      value: -8.146231
       objectReference: {fileID: 0}
     - target: {fileID: 710223211982882680, guid: 24f8d3b6fe2664d2d97f637042e42147, type: 3}
       propertyPath: m_LocalPosition.y
